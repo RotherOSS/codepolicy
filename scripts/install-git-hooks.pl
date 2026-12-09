@@ -45,12 +45,13 @@ Options:
     -f, --force                 overwrite existing hooks that are not symlinks
 
 The hooks directory needs to be passed when setting up a worktree.
+This is because F<.git> is a file in worktrees and thus F<.git/hooks> cant't be used.
 
     cd worktree_for_10_1
     git config extensions.worktreeConfig true
     mkdir .githooks
     git config --worktree core.hookspath .githooks
-    ../CodePolicy_10_1/scripts/uninstall-git-hooks.pl --hooks-directory .githooks
+    ../CodePolicy_10_1/scripts/install-git-hooks.pl --hooks-directory .githooks
 
 =head1 OPTIONS
 
