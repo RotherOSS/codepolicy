@@ -93,6 +93,7 @@ sub validate_source {
         Test2::Tools::Spec
         Time::HiRes
         Types::Serialiser
+        Types::Standard
     );
 
     my $AllowedExternalModulesRegex = '\A \s* use \s+ (?: ' . join( '|', @AllowedExternalModules ) . ' ) ';
