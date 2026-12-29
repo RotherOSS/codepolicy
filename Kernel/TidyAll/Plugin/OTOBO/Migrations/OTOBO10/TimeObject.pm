@@ -51,7 +51,7 @@ sub validate_source {
     if ($ErrorMessage) {
         return $Self->DieWithError(<<"EOF");
 Use of deprecated Kernel::System::Time is not allowed anymore except for legacy API interfaces. Please use Kernel::System::DateTime instead.
-    Please see https://doc.otobo.org/manual/dev/11.0/en/content/how-it-works/date-time.html.
+    Please see https://doc.otobo.org/manual/dev/11.1/en/content/how-it-works/date-time.html.
 $ErrorMessage
 EOF
     }
